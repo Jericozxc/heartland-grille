@@ -1,0 +1,806 @@
+/* 1. RESET STYLES */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* 2. HEADER & HERO SECTION */
+.header-section {
+    background-image: url('images/hero-section.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.brand-logo span {
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    list-style: none;
+    gap: 40px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.navbar li a:hover {
+    border-bottom: 2px solid yellow;
+    color: yellow;
+}
+
+.main-content {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-content {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+}
+
+.brand-title h1 {
+    font-family: sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 40px;
+}
+
+.brand-title span {
+    color: yellow;
+}
+
+.sub-title p {
+    font-style: italic;
+    font-size: 15px;
+}
+
+.hero-btn {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.hero-btn button {
+    padding: 10px 15px;
+    background: none;
+    color: white;
+    font-family: sans-serif;
+    border: 1px solid yellow;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.hero-btn button:hover {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+}
+
+/* 3. WELCOME SECTION */
+.main-section {
+    background-image: url('images/welcome-page.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    color: white;
+    padding: 60px 0;
+}
+
+.welcome-section {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-text h2 {
+    font-family: sans-serif;
+    text-transform: uppercase;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+.welcome-text span {
+    color: yellow;
+}
+
+.welcome-description p {
+    font-family: sans-serif;
+    line-height: 1.6;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.welcome-description span {
+    color: yellow;
+}
+
+.welcome-footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    flex-wrap: wrap; /* Para responsive kapag lumiliit ang screen */
+}
+
+.chef-img img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border: 2px solid yellow;
+    border-radius: 50%;
+}
+
+.restaurant-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fresh-ingredients,
+.cozy-ambiance,
+.exceptional-service {
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    align-items: center;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid yellow;
+    border-radius: 9px;
+}
+
+.img-icon img {
+    background-color: yellow;
+    border-radius: 50%;
+    padding: 5px;
+    width: 40px;
+    height: 40px;
+}
+
+.card-description h3 {
+    font-family: sans-serif;
+}
+
+.card-description p {
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.btn-footer button {
+    padding: 10px 15px;
+    font-weight: bold;
+    border: none;
+    background-color: yellow;
+    color: black;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 9px;
+}
+
+.btn-footer button:hover {
+    background: none;
+    border: 1px solid yellow;
+    color: white;
+}
+
+/* 4. GALLERY SECTION */
+.gallery-section {
+    background-image: url('images/galerry-page.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+}
+
+.gallery-content-centered {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-text span {
+    font-family: sans-serif;
+    text-transform: uppercase;
+    color: yellow;
+    font-weight: bold;
+    font-size: 40px;
+    letter-spacing: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding-top: 40px;
+    height: 550px;
+}
+
+.middle-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 100%;
+}
+
+.middle-card .sub-item-wrapper {
+    flex: 1;
+    min-height: 0;
+    position: relative;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+.left-card,
+.middle-card .sub-item-wrapper,
+.right-card {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    position: relative;
+    height: 100%;
+}
+
+.left-card .overlay,
+.middle-card .sub-item-wrapper .overlay,
+.right-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    transition: background-color 0.5s ease;
+    pointer-events: none;
+}
+
+.left-card .overlay-text,
+.middle-card .sub-item-wrapper .overlay-text,
+.right-card .overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 2.5em;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    font-family: sans-serif;
+    width: 90%;
+}
+
+.left-card:hover img,
+.middle-card .sub-item-wrapper:hover img,
+.right-card:hover img {
+    transform: scale(1.1);
+}
+
+.left-card:hover .overlay,
+.middle-card .sub-item-wrapper:hover .overlay,
+.right-card:hover .overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.left-card:hover .overlay-text,
+.middle-card .sub-item-wrapper:hover .overlay-text,
+.right-card:hover .overlay-text {
+    opacity: 1;
+}
+
+.gallery-text-buttom {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 30px;
+}
+
+.visit span {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.text2 span {
+    color: yellow;
+}
+
+.gallery-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.gallery-btn button {
+    padding: 10px 25px;
+    font-weight: bold;
+    background: none;
+    border: 1px solid yellow;
+    color: white;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.gallery-btn button:hover {
+    background-color: yellow;
+    color: black;
+}
+
+/* 5. FOOTER SECTION */
+.footer-section {
+    background-color: black;
+    width: 100%;
+    padding: 60px 0 20px 0;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    gap: 50px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid yellow;
+    flex-wrap: wrap;
+}
+
+.footer-header h3 {
+    color: yellow;
+    font-size: 14px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.logo-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.logo-footer p {
+    font-family: sans-serif;
+    font-size: 12px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.quick-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 10px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.quick-links a {
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.quick-links a:hover {
+    border-bottom: 1px solid yellow;
+    color: yellow;
+}
+
+.contact-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.contact-footer span {
+    font-family: sans-serif;
+    font-size: 12px;
+}
+
+.img-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socials img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border: 2px solid yellow;
+    border-radius: 50%;
+}
+
+.tiktok {
+    background-color: white;
+    border-radius: 50%;
+}
+
+.copy-right span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    font-family: sans-serif;
+    font-size: 11px;
+    color: #888;
+}
+
+/* I-target ang about-header para mapalitan ang background image */
+.header-section.about-header {
+    background-image: url('images/about-container-bg.jpg'); /* Palitan mo ito ng pangalan ng image para sa about page niyo */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.about-header .brand-title h1 {
+    font-size: 80px;
+}
+
+.about-header .sub-title p {
+    font-size: 20px; /* Dating 15px */
+    margin-top: 10px; /* Nagbibigay ng kaunting espasyo sa pagitan ng pamagat at subtitle */
+}
+
+.about-main-container {
+    background-image: url(images/galerry-page.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 100vw;
+    min-height: 70vh;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+}
+
+.about-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+.top-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-header-title h2 {
+    text-transform: uppercase;
+    font-size: 50px;
+    font-family: sans-serif;
+}
+
+.top-content p {
+    line-height: 1.3;
+    font-family: sans-serif;
+    font-size: 14px;
+    padding-bottom: 30px;
+}
+
+.about-header-title span {
+    color: yellow;
+}
+
+.story-board {
+    display: flex;
+    gap: 30px;
+    flex-direction: row;
+}
+
+.story {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.story-board {
+    padding-top: 50px;
+}
+
+.our-values,
+.our-story,
+.meet-the-team {
+    border: 1px solid yellow;
+    padding: 10px 20px;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    display: flex;
+}
+
+.title-header-story {
+    color: yellow;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-family: sans-serif;
+}
+
+.our-values,
+.our-story,
+.meet-the-team p{
+    font-family: sans-serif;
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+.right-images img {
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+/* ==========================================================================
+   MENU PAGE SPECIFIC STYLES
+   ========================================================================== */
+
+.header-section.menu-header {
+    background-image: url('images/fork-near-plate-with-twig.jpg'); /* Palitan ng iyong menu banner image file name */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.brand-title.menu-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.brand-title.menu-title span {
+    color: yellow;
+    font-size: 32px;
+    font-family: sans-serif;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.brand-title.menu-title h1 {
+    font-size: 75px; 
+    color: white;
+    font-family: 'Georgia', serif;
+    letter-spacing: 2px;
+    margin-top: -10px;
+}
+
+
+.menu-cards-section {
+    background-color: #e5e5e5; 
+    padding: 60px 0;
+    width: 100%;
+}
+
+.menu-cards-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.category-card {
+    flex: 1;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card .card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); 
+    transition: background-color 0.4s ease;
+}
+
+.category-card .category-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    width: 80%;
+    border-top: 1px solid rgba(255,255,255,0.4);
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 0;
+}
+
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-card:hover .card-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.food-collection-section {
+    background-color: #f2f2f2;
+    padding: 60px 0;
+    width: 100%;
+}
+
+.collection-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.collection-header h2 {
+    font-family: sans-serif;
+    font-size: 36px;
+    letter-spacing: 5px;
+    color: #222;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.collection-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: yellow;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  
+    gap: 20px;
+    width: 100%;
+}
+
+.food-item {
+    aspect-ratio: 1 / 1; 
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.food-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.food-item:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .menu-cards-container {
+        flex-direction: column;
+    }
+    .category-card {
+        height: 250px;
+    }
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .brand-title.menu-title h1 {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
